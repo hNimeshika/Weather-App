@@ -6,6 +6,10 @@ A simple and responsive Weather Application built using **HTML, CSS, and JavaScr
 
 [View Weather App](https://hNimeshika.github.io/Weather-App/)
 
+## 📸 Screenshots
+
+![Weather App Screenshot](screenshots/weather-app.png)
+
 ## ✨ Features
 
 - Search weather by city name
